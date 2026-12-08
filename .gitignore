@@ -1,0 +1,24 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node / Build / Logs
+node_modules/
+npm-debug.log*
+coverage/
+*.log
+
+# Python / Solver artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment
+.env
+.env.*

@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #F6F8FC;
+  color: #1E293B;
+}
+.tab-active {
+  color: #1B365D;
+  border-bottom: 2.5px solid #1B365D;
+  background: #FFFFFF;
+}
+.tab-inactive {
+  color: #64748B;
+  border-bottom: 2.5px solid transparent;
+}
+.tab-inactive:hover {
+  color: #1B365D;
+  background: #F1F5F9;
+}
+.chip-selected {
+  background-color: #1B365D;
+  color: #FFFFFF;
+  border-color: #1B365D;
+}
+.chip-danger {
+  background-color: #8B1E3F;
+  color: #FFFFFF;
+  border-color: #8B1E3F;
+}
+.chip-unselected {
+  background-color: #FFFFFF;
+  color: #334155;
+  border-color: #CBD5E1;
+}
+.chip-unselected:hover {
+  border-color: #1B365D;
+  background-color: #F8FAFC;
+}
+.custom-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
