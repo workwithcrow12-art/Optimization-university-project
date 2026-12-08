@@ -1,0 +1,110 @@
+{
+  "metadata": {
+    "source": "BaoCao_MAT2407_Nhom11_HoanChinh.tex (Table 4 & Table 5) / python/run_scenarios.py",
+    "solver": "SciPy HiGHS (scipy.optimize.milp)",
+    "group": "Nhóm 11 — MAT2407 (HUS, ĐHQGHN)",
+    "commit": "mat2407-nhom11-v2.0",
+    "seed": 42,
+    "time_limit_sec": 15,
+    "mip_rel_gap": 0.02,
+    "infeasible_label": "Không dành cho người",
+    "note": "Số liệu chuẩn xuất từ HiGHS offline (đã gộp cận [LB, Incumbent]). KB1 đã chứng minh cận trên chặt Z*_KB1 <= 937.00 kVND."
+  },
+  "scenarios": [
+    {
+      "id": "kb1",
+      "label": "KB1: Cơ sở",
+      "lb": 637.99,
+      "inc": 1041.25,
+      "tight_ub": 937.0,
+      "cash": 835.0,
+      "trips": 5,
+      "waste_g": 4125,
+      "gap_pct": 38.7
+    },
+    {
+      "id": "kb2",
+      "label": "KB2: Hằng ngày",
+      "lb": 731.13,
+      "inc": 1053.25,
+      "tight_ub": 1053.25,
+      "cash": 897.0,
+      "trips": 7,
+      "waste_g": 3125,
+      "gap_pct": 30.6
+    },
+    {
+      "id": "kb3",
+      "label": "KB3: Giá +20%",
+      "lb": 803.33,
+      "inc": 1198.25,
+      "tight_ub": 1198.25,
+      "cash": 992.0,
+      "trips": 5,
+      "waste_g": 4125,
+      "gap_pct": 33.0
+    },
+    {
+      "id": "kb4",
+      "label": "KB4: Tủ 10L",
+      "lb": 628.1,
+      "inc": 1041.25,
+      "tight_ub": 1041.25,
+      "cash": 835.0,
+      "trips": 5,
+      "waste_g": 4125,
+      "gap_pct": 39.7
+    },
+    {
+      "id": "s1001001",
+      "label": "Mẫu 1001001",
+      "lb": 951.13,
+      "inc": 970.5,
+      "tight_ub": 970.5,
+      "cash": 808.0,
+      "trips": 3,
+      "waste_g": 3250,
+      "gap_pct": 2.0
+    },
+    {
+      "id": "shared2",
+      "label": "Ở ghép 2 ng (÷2)",
+      "lb": 490.56,
+      "inc": 557.5,
+      "tight_ub": 557.5,
+      "cash": 517.0,
+      "trips": 4,
+      "waste_g": 810,
+      "gap_pct": 12.0
+    },
+    {
+      "id": "personal",
+      "label": "Dị ứng/≤20p/Bận",
+      "lb": 848.67,
+      "inc": 937.0,
+      "tight_ub": 937.0,
+      "cash": 773.0,
+      "trips": 4,
+      "waste_g": 3280,
+      "gap_pct": 9.4
+    }
+  ],
+  "shadow_prices": {
+    "lp_kb1_kVND": 380.08,
+    "integrality_gap_upper_pct": 59.4,
+    "rows": [
+      {
+        "name": "Chất xơ — cận dưới (kVND / g / tuần)",
+        "kb1": 1.6184,
+        "kb2": 1.8214,
+        "s1001001": 1.9222
+      },
+      {
+        "name": "Chất béo — cận trên (kVND / g / tuần)",
+        "kb1": 0.3021,
+        "kb2": 0.23,
+        "s1001001": 0.4225
+      }
+    ]
+  }
+}
