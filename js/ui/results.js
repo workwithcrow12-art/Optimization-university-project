@@ -4,8 +4,6 @@
 // Học phần Tối ưu hóa (MAT2407) — Nhóm 11
 // =========================================================================
 function renderResults(sol) {
-  const schedCount = generateFeasibleSchedules(state).length;
-  document.getElementById('badge-schedules').textContent = `${schedCount} lịch khả thi`;
   const dims = computeModelDimensions(state);
   document.getElementById('strip-vars').textContent = `${dims.totalVars.toLocaleString('vi-VN')} biến (${dims.totalInt} nguyên)`;
 
